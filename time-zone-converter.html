@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Time Zone Converter - LifeCalcHub</title><meta name="description" content="Convert times between Malaysia, London, New York, Los Angeles, and Tokyo."><link rel="stylesheet" href="styles.css"></head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">L</span><span>LifeCalcHub</span></a><nav class="top-nav" aria-label="Main navigation"><a href="index.html#tools">Tools</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav></header>
+  <main class="tool-page-main">
+    <section class="tool-page-copy"><p class="eyebrow">Time calculator</p><h1>Time Zone Converter</h1><p>Convert a time between common time zones including Malaysia, London, New York, Los Angeles, and Tokyo. It is useful for calls, travel, and remote work planning.</p><p>This simple version uses fixed UTC offsets and does not adjust for every daylight saving change.</p><div class="related-tools"><a href="date-difference-calculator.html">Date Difference</a><a href="age-calculator.html">Age Calculator</a><a href="index.html">All Tools</a></div></section>
+    <article class="tool-card"><div class="tool-title"><span class="tool-icon">TIME</span><h3>Time Zone Converter</h3></div><label>Your time<input id="time-input" type="time"></label><label>Convert from<select id="time-from"><option value="8">Malaysia / Singapore</option><option value="0">London UTC</option><option value="-5">New York</option><option value="-8">Los Angeles</option><option value="9">Tokyo</option></select></label><label>Convert to<select id="time-to"><option value="0">London UTC</option><option value="8">Malaysia / Singapore</option><option value="-5">New York</option><option value="-8">Los Angeles</option><option value="9">Tokyo</option></select></label><button data-calc="time">Convert Time</button><p class="result" id="time-result">Choose a time and zones.</p></article>
+  </main>
+  <footer class="site-footer"><span>LifeCalcHub</span><nav class="footer-links" aria-label="Footer navigation"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></footer>
+  <script src="script.js"></script>
+</body>
+</html>

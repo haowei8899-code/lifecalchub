@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMI Calculator - LifeCalcHub</title>
+  <meta name="description" content="Calculate your body mass index with a simple BMI calculator and visual health range scale.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">L</span><span>LifeCalcHub</span></a>
+    <nav class="top-nav" aria-label="Main navigation"><a href="index.html#tools">Tools</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
+  </header>
+  <main class="tool-page-main">
+    <section class="tool-page-copy">
+      <p class="eyebrow">Health calculator</p>
+      <h1>BMI Calculator</h1>
+      <p>Use this BMI calculator to estimate your body mass index from height and weight. The colored scale gives a quick visual guide from lower range to higher range.</p>
+      <p>BMI is useful for general screening, but it does not measure body fat directly. For health decisions, talk with a qualified medical professional.</p>
+      <div class="related-tools"><a href="calorie-calculator.html">Calorie Calculator</a><a href="age-calculator.html">Age Calculator</a><a href="index.html">All Tools</a></div>
+    </section>
+    <article class="tool-card">
+      <div class="tool-title"><span class="tool-icon">BMI</span><h3>BMI Calculator</h3></div>
+      <label>Height (cm)<input id="bmi-height" type="number" min="1" placeholder="170"></label>
+      <label>Weight (kg)<input id="bmi-weight" type="number" min="1" placeholder="65"></label>
+      <button data-calc="bmi">Calculate BMI</button>
+      <div class="bmi-scale" aria-label="BMI health range scale"><div class="bmi-scale-track"><span class="bmi-pointer" id="bmi-pointer"></span></div><div class="bmi-scale-labels"><span>Low</span><span>Healthy</span><span>High</span></div></div>
+      <p class="result" id="bmi-result">Enter your height and weight.</p>
+    </article>
+  </main>
+  <footer class="site-footer"><span>LifeCalcHub</span><nav class="footer-links" aria-label="Footer navigation"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></footer>
+  <script src="script.js"></script>
+</body>
+</html>

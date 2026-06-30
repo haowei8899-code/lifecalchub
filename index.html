@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LifeCalcHub - Free Everyday Calculators</title>
+  <meta name="description" content="Free everyday calculators for BMI, age, date difference, loan payments, and tips. Fast, simple, and mobile friendly.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="LifeCalcHub home">
+      <span class="brand-mark">L</span>
+      <span>LifeCalcHub</span>
+    </a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="#tools">Tools</a>
+      <a href="#guides">Guides</a>
+      <a href="#faq">FAQ</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Free everyday tools</p>
+        <h1>Quick calculators for daily decisions.</h1>
+        <p class="hero-text">Calculate BMI, age, dates, loan payments, tips, percentages, units, salary, calories, and time zones in a clean website built for search traffic and future ad revenue.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#tools">Open calculators</a>
+          <a class="secondary-button" href="#guides">Read guides</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="metric-panel">
+          <span class="panel-label">Today</span>
+          <strong>10</strong>
+          <span>useful tools</span>
+        </div>
+        <div class="mini-chart">
+          <span style="height: 38%"></span>
+          <span style="height: 58%"></span>
+          <span style="height: 44%"></span>
+          <span style="height: 78%"></span>
+          <span style="height: 64%"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="ad-strip" aria-label="Advertisement placeholder">
+      <span>Ad space reserved for future monetization</span>
+    </section>
+
+    <section id="tools" class="tools-section">
+      <div class="section-heading">
+        <p class="eyebrow">Toolbox</p>
+        <h2>Everyday Calculators</h2>
+      </div>
+
+      <div class="tools-grid">
+        <article class="tool-card">
+          <div class="tool-title">
+            <span class="tool-icon">BMI</span>
+            <h3>BMI Calculator</h3>
+          </div>
+          <a class="tool-page-link" href="bmi-calculator.html">Open calculator page</a>
+          <label>Height (cm)<input id="bmi-height" type="number" min="1" placeholder="170"></label>
+          <label>Weight (kg)<input id="bmi-weight" type="number" min="1" placeholder="65"></label>
+          <button data-calc="bmi">Calculate BMI</button>
+          <div class="bmi-scale" aria-label="BMI health range scale">
+            <div class="bmi-scale-track">
+              <span class="bmi-pointer" id="bmi-pointer"></span>
+            </div>
+            <div class="bmi-scale-labels">
+              <span>Low</span>
+              <span>Healthy</span>
+              <span>High</span>
+            </div>
+          </div>
+          <p class="result" id="bmi-result">Enter your height and weight.</p>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-title">
+            <span class="tool-icon">AGE</span>
+            <h3>Age Calculator</h3>
+          </div>
+          <a class="tool-page-link" href="age-calculator.html">Open calculator page</a>
+          <label>Date of birth<input id="age-date" type="date"></label>
+          <button data-calc="age">Calculate Age</button>
+          <p class="result" id="age-result">Choose your birth date.</p>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-title">
+            <span class="tool-icon">DAY</span>
+            <h3>Date Difference</h3>
+          </div>
+          <a class="tool-page-link" href="date-difference-calculator.html">Open calculator page</a>
+          <label>Start date<input id="date-start" type="date"></label>
+          <label>End date<input id="date-end" type="date"></label>
+          <button data-calc="date">Count Days</button>
+          <p class="result" id="date-result">Pick two dates.</p>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-title">
+            <span class="tool-icon">LOAN</span>
+            <h3>Loan Calculator</h3>
+          </div>
+          <a class="tool-page-link" href="loan-calculator.html">Open calculator page</a>
+          <label>Loan amount<input id="loan-amount" type="number" min="0" placeholder="200000"></label>
+          <label>Annual rate (%)<input id="loan-rate" type="number" min="0" step="0.01" placeholder="4.5"></label>
+          <label>Years<input id="loan-years" type="number" min="1" placeholder="30"></label>
+          <button data-calc="loan">Calculate Payment</button>
+          <p class="result" id="loan-result">Enter loan details.</p>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-title">
+            <span class="tool-icon">TIP</span>
+            <h3>Tip Calculator</h3>
+          </div>
+          <a class="tool-page-link" href="tip-calculator.html">Open calculator page</a>
+          <label>Bill amount<input id="tip-bill" type="number" min="0" placeholder="80"></label>
+          <label>Tip (%)<input id="tip-rate" type="number" min="0" placeholder="15"></label>
+          <label>People<input id="tip-people" type="number" min="1" placeholder="2"></label>
+          <button data-calc="tip">Calculate Tip</button>
+          <p class="result" id="tip-result">Enter bill details.</p>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-title">
+            <span class="tool-icon">%</span>
+            <h3>Percentage Calculator</h3>
+          </div>
+          <a class="tool-page-link" href="percentage-calculator.html">Open calculator page</a>
+          <label>Value<input id="percent-value" type="number" placeholder="25"></label>
+          <label>Total<input id="percent-total" type="number" placeholder="200"></label>
+          <button data-calc="percent">Calculate Percent</button>
+          <p class="result" id="percent-result">Find what percent one number is of another.</p>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-title">
+            <span class="tool-icon">UNIT</span>
+            <h3>Unit Converter</h3>
+          </div>
+          <a class="tool-page-link" href="unit-converter.html">Open calculator page</a>
+          <label>Value<input id="unit-value" type="number" placeholder="10"></label>
+          <label>Convert
+            <select id="unit-type">
+              <option value="km-mi">Kilometers to miles</option>
+              <option value="mi-km">Miles to kilometers</option>
+              <option value="kg-lb">Kilograms to pounds</option>
+              <option value="lb-kg">Pounds to kilograms</option>
+              <option value="c-f">Celsius to Fahrenheit</option>
+              <option value="f-c">Fahrenheit to Celsius</option>
+            </select>
+          </label>
+          <button data-calc="unit">Convert Unit</button>
+          <p class="result" id="unit-result">Choose a conversion.</p>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-title">
+            <span class="tool-icon">PAY</span>
+            <h3>Salary Calculator</h3>
+          </div>
+          <a class="tool-page-link" href="salary-calculator.html">Open calculator page</a>
+          <label>Monthly salary<input id="salary-monthly" type="number" min="0" placeholder="4000"></label>
+          <label>Bonus<input id="salary-bonus" type="number" min="0" placeholder="1000"></label>
+          <button data-calc="salary">Calculate Annual Pay</button>
+          <p class="result" id="salary-result">Enter salary details.</p>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-title">
+            <span class="tool-icon">CAL</span>
+            <h3>Calorie Calculator</h3>
+          </div>
+          <a class="tool-page-link" href="calorie-calculator.html">Open calculator page</a>
+          <label>Weight (kg)<input id="calorie-weight" type="number" min="1" placeholder="65"></label>
+          <label>Activity
+            <select id="calorie-activity">
+              <option value="26">Light activity</option>
+              <option value="31">Moderate activity</option>
+              <option value="36">High activity</option>
+            </select>
+          </label>
+          <button data-calc="calorie">Estimate Calories</button>
+          <p class="result" id="calorie-result">Estimate daily maintenance calories.</p>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-title">
+            <span class="tool-icon">TIME</span>
+            <h3>Time Zone Converter</h3>
+          </div>
+          <a class="tool-page-link" href="time-zone-converter.html">Open calculator page</a>
+          <label>Your time<input id="time-input" type="time"></label>
+          <label>Convert from
+            <select id="time-from">
+              <option value="8">Malaysia / Singapore</option>
+              <option value="0">London UTC</option>
+              <option value="-5">New York</option>
+              <option value="-8">Los Angeles</option>
+              <option value="9">Tokyo</option>
+            </select>
+          </label>
+          <label>Convert to
+            <select id="time-to">
+              <option value="0">London UTC</option>
+              <option value="8">Malaysia / Singapore</option>
+              <option value="-5">New York</option>
+              <option value="-8">Los Angeles</option>
+              <option value="9">Tokyo</option>
+            </select>
+          </label>
+          <button data-calc="time">Convert Time</button>
+          <p class="result" id="time-result">Choose a time and zones.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="guides" class="content-section">
+      <div>
+        <p class="eyebrow">Useful guides</p>
+        <h2>Simple answers that help visitors stay longer</h2>
+      </div>
+      <div class="guide-grid">
+        <article>
+          <h3>What is BMI?</h3>
+          <p>BMI is a quick body weight indicator based on height and weight. It is useful for general screening, but it is not a full medical diagnosis.</p>
+        </article>
+        <article>
+          <h3>How loan payments work</h3>
+          <p>Monthly loan payments depend on the amount borrowed, interest rate, and repayment period. A longer term usually lowers the monthly payment but increases total interest.</p>
+        </article>
+        <article>
+          <h3>Why date tools get traffic</h3>
+          <p>People search for date differences, ages, deadlines, and anniversaries every day. Calculator pages can earn steady search visits over time.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+      <p class="eyebrow">FAQ</p>
+      <h2>Common Questions</h2>
+      <details>
+        <summary>Can this website make money from ads?</summary>
+        <p>Yes, but it needs published pages, useful content, and traffic first. Ad approval usually comes after the website looks complete and trustworthy.</p>
+      </details>
+      <details>
+        <summary>Do calculators help with SEO?</summary>
+        <p>They can. A useful calculator gives visitors a reason to click, use the page, and come back later.</p>
+      </details>
+      <details>
+        <summary>Can more tools be added?</summary>
+        <p>Yes. Currency, calorie, tax, percentage, salary, and time zone calculators are natural next additions.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>LifeCalcHub</span>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </footer>
+
+  <aside class="floating-ad" id="floating-ad" aria-label="Advertisement placeholder">
+    <button class="ad-close" type="button" aria-label="Close advertisement" id="ad-close">x</button>
+    <span class="ad-label">Advertisement</span>
+    <strong>Useful tools save time</strong>
+    <p>Future ad space for sponsors or Google ads.</p>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
